@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff", "pip-audit"]
+dev = ["hypothesis", "pytest>=8", "ruff", "pip-audit"]
 
 [project.scripts]
 price-alerts = "price_alerts.cli:main"
